@@ -1,6 +1,6 @@
 ## **Text Embeddings**
 
-Code based upon the Odden et al. paper and the G.E.V.I.R repository, using sentence embeddings to code student
+Code based upon the Odden et al. paper, uses sentence embeddings to code student
 writing. Everything is in one notebook, **[`text_embeddings_FA26.ipynb`](text_embeddings_FA26.ipynb)**, which asks:
 
 - What datasets work the best for a text embeddings workflow (with centroid/Odden et al. style method)?
